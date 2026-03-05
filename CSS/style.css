@@ -1,0 +1,90 @@
+body{
+  font-family: Arial;
+  text-align: center;
+  margin:0;
+  background-color: #c7cace;
+}
+
+#map{
+  margin-top: 5%;
+  height:500px;
+  width:50%;
+  border-radius: 10px;
+}
+
+.coordenadass{
+  margin-bottom: 5%;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: #1e293b;
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.separador {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+  text-align: center;
+  background-color: #bcbcbc;
+}
+
+.separador p {
+  max-width: 600px;
+  font-size: 1.1rem;
+  color: #334155;
+}
+
+footer {
+  background-color: #0f172a;
+  color: white;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+footer h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+footer p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+@media (min-width: 768px) {
+  header h1 {
+    font-size: 2.5rem;
+  }
+
+  .separador p {
+    font-size: 1.2rem;
+  }
+
+  footer h2 {
+    font-size: 1.5rem;
+  }
+}
